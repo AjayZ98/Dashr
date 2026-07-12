@@ -1,0 +1,6 @@
+{
+  "name": "Dashr",
+  "description": "A hyperlocal supermarket delivery application that connects you to your neighborhood stores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
